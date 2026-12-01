@@ -1,52 +1,52 @@
-console.log("Abriendo portal de la nave");
-let portal = 10;
-while (portal <= 5) {
-    console.log("Abriendo Portal" + portal);
-    portal++;
+console.log("Abriendo expedientes de la inmobiliaria");
+let expediente = 10;
+while (expediente <= 5) {
+    console.log("Abriendo Expediente" + expediente);
+    expediente++;
 }
-console.log("Todos los portales han sido abiertos");
+console.log("Todos los expedientes han sido abiertos");
 
-console.log("Cuenta regresiva despegue de la nave de Morty");
+console.log("Cuenta regresiva apertura de la oficina de Carlos");
 let i = 10;
 while (i >= 0) {
-    console.log('Faltan ' + i + ' segundos para el despegue de la nave de Morty');
+    console.log('Faltan ' + i + ' segundos para la apertura de la oficina de Carlos');
     i--;
 }
 
-console.log("Recarga la pistola de portales de Rick");
-let energia = 50;
+console.log("Recarga del presupuesto de campaña de Ana");
+let presupuesto = 50;
 let recarga = 10;
 let totalRecarga = 0;
-while (energia < 100) {
-    energia += recarga;
-    totalRecarga ++;
-    console.log("Nivel de energía: " + energia + "%");
+while (presupuesto < 100) {
+    presupuesto += recarga;
+    totalRecarga++;
+    console.log("Nivel de presupuesto: " + presupuesto + "%");
 }
-console.log("Pistola de portales recargada al 100% despues de:" + totalRecarga + "% de recarga");
+console.log("Presupuesto de campaña recargado al 100% despues de:" + totalRecarga + "% de recarga");
 
-console.log("Consumo de Combustible de la nave de Rick");
-let combustible = 100;
+console.log("Consumo de disponibilidad de Ana");
+let disponibilidad = 100;
 let consumo = 45;
-let viaje = 0;
-while (combustible >= consumo ) {
-    combustible -= consumo;
-    viaje++;
-    console.log("Viaje número: " + viaje + " realizado, consumo de combustible: " + combustible + "%");
-    if(combustible < 50) {
-        console.log("Advertencia: Combustible bajo, nivel actual: " + combustible + "%");
+let visita = 0;
+while (disponibilidad >= consumo) {
+    disponibilidad -= consumo;
+    visita++;
+    console.log("Visita número: " + visita + " realizada, disponibilidad restante: " + disponibilidad + "%");
+    if (disponibilidad < 50) {
+        console.log("Advertencia: Disponibilidad baja, nivel actual: " + disponibilidad + "%");
     }
 }
 
-console.log("Activar portales de dimensiones peligrosas con Do ....... While");
-let energiaPortal = 50;
+console.log("Activar campañas en zonas de alta demanda con Do ....... While");
+let presupuestoZona = 50;
 do {
-    console.log("Activando portal de dimensión peligrosa, nivel de energía: " + energiaPortal + "%");
-    energiaPortal -= 15;
+    console.log("Activando campaña en zona de alta demanda, nivel de presupuesto: " + presupuestoZona + "%");
+    presupuestoZona -= 15;
 }
-while (energiaPortal > 0);
-console.log("Nivel de energía insuficiente para activar más portales");
+while (presupuestoZona > 0);
+console.log("Nivel de presupuesto insuficiente para activar más campañas");
 
-console.log("Comprar una psitola de portales para Rick");
+console.log("Adquirir un local comercial para Carlos");
 let ahorros = 580;
 let meta = 500;
 let ahorroSemanal = 70;
@@ -57,5 +57,5 @@ do {
     console.log("Semana " + semanas + ": Ahorros actuales: " + ahorros + " unidades");
 }
 while (ahorros < meta);
-console.log("Rick ha alcanzado su meta de ahorro después de " + semanas + " semanas.");
+console.log("Carlos ha alcanzado su meta de ahorro después de " + semanas + " semanas.");
 

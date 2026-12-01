@@ -1,50 +1,50 @@
-let dimension = 4;
-switch (dimension) {
+let zona = 4;
+switch (zona) {
     case 1:
-        console.log("Estas en la dimensión C-137");
+        console.log("Estás en la zona Norte");
         break;
     case 2:
-        console.log("Estas en la dimensión C-140");
+        console.log("Estás en la zona Sur");
         break;
     case 3:
-        console.log("Estas en la dimensión C-500");
+        console.log("Estás en la zona Centro");
         break;
     case 4:
-        console.log("Estas en la dimensión de Alejandro");
+        console.log("Estás en la zona de Alejandro");
         break;
     default:
-        console.log("No se que dimensión es esa");
+        console.log("No sé qué zona es esa");
 }
 
-let personaje = "Rick";
-switch (personaje) {
-    case "Rick":
-    case "Morty":
-        console.log("¡Hola Rick y Morty! ¿Preparado para la locura?");
+let asesor = "Carlos";
+switch (asesor) {
+    case "Carlos":
+    case "Ana":
+        console.log("¡Hola Carlos y Ana! ¿Preparados para cerrar ventas?");
         break;
-    case "Summer":
-        console.log("¡Hola Summer! ¿Lista para la acción?");
+    case "Luis":
+        console.log("¡Hola Luis! ¿Listo para mostrar propiedades?");
         break;
     default:
-        console.log("No reconocemos a este personaje, ¡ten cuidado!");
+        console.log("No reconocemos a este asesor, ¡ten cuidado!");
 }
 
-let energia = 50;
+let disponibilidad = 50;
 switch (true) {
-    case (energia > 0 && energia <= 25):
-        console.log("Tienes poca energía para la aventura.");
+    case (disponibilidad > 0 && disponibilidad <= 25):
+        console.log("Tienes poca disponibilidad para visitas.");
         break;
-    case (energia > 25 && energia <= 50):
-        console.log("Tienes algo de energía para la aventura.");
+    case (disponibilidad > 25 && disponibilidad <= 50):
+        console.log("Tienes algo de disponibilidad para visitas.");
         break;
-    case (energia > 50 && energia <= 75):
-        console.log("Tienes suficiente energía para la aventura.");
+    case (disponibilidad > 50 && disponibilidad <= 75):
+        console.log("Tienes suficiente disponibilidad para visitas.");
         break;
-    case (energia > 75  && energia <= 100):
-        console.log("Tu energía es alta, ¡ten cuidado!");
+    case (disponibilidad > 75 && disponibilidad <= 100):
+        console.log("Tu disponibilidad es alta, ¡aprovecha para agendar!");
         break;
     default:
-        console.log("No tienes suficiente energía para continuar la aventura.");
+        console.log("No tienes suficiente disponibilidad para continuar las visitas.");
 }
 
 console.log("Calculadora");
@@ -75,5 +75,5 @@ switch (operacion) {
         break;
     default:
         console.log("Operación no reconocida.");
-}    
+} 
 

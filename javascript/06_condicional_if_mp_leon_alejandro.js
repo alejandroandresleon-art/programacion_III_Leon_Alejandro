@@ -1,123 +1,123 @@
 const prompt = require('prompt-sync')();
 
 console.log("Condicionales If");
-let energia = Number(prompt("Rick cuanta energía tienes?"));
+let presupuesto = Number(prompt("Asesor cuánto presupuesto tiene el cliente?"));
 
-if (energia > 0) {
-    console.log("Tienes energía para continuar la aventura");
+if (presupuesto > 0) {
+    console.log("Hay presupuesto para continuar la búsqueda");
 }
 
-console .log("Condicionales If-Else");
-let combustible = Number(prompt("Rick cuanto combustible tienes?"));
-if (combustible > 0) {
-    console.log("Tienes combustible para continuar la aventura");
+console.log("Condicionales If-Else");
+let propiedadesDisponibles = Number(prompt("Asesor cuántas propiedades disponibles hay?"));
+if (propiedadesDisponibles > 0) {
+    console.log("Hay propiedades disponibles para mostrar");
 } else {
-    console.log("No tienes combustible para continuar la aventura");
+    console.log("No hay propiedades disponibles para mostrar");
 }
 
 console.log("Condicionales If-Else If-Else");
-let dimension = prompt("Rick en que dimensión estas?");
-if (dimension === "C-137") {
-    console.log("Estas en la dimensión correcta");
-} else if (dimension === "C-140") {
-    console.log("Estas en la dimensión equivocada");
+let zona = prompt("Asesor en qué zona está la propiedad?");
+if (zona === "Norte") {
+    console.log("Estás en la zona correcta");
+} else if (zona === "Sur") {
+    console.log("Estás en otra zona");
 } else {
-    console.log("No se que dimensión es esa");
+    console.log("No sé qué zona es esa");
 }
 
 console.log("Condicional If pero con operadores lógicos");
-let energia3=50;
-let combustible3=400;
+let presupuesto3 = 50;
+let propiedades3 = 400;
 
-if (energia3 > 0 && combustible3 > 0) {
-    console.log("Tienes energía y combustible para continuar la aventura");
+if (presupuesto3 > 0 && propiedades3 > 0) {
+    console.log("Hay presupuesto y propiedades para continuar la gestión");
 } else {
-    console.log("No tienes energía o combustible para continuar la aventura");
+    console.log("No hay presupuesto o propiedades para continuar la gestión");
 }
 
-console.log("Control de viajes internacionales");
-let combustible4=400;
-let energia4=50;
-let rick_disponible="si";
-let summer_disponible="no";
-let nave_averiada="no";
+console.log("Control de visitas de propiedades");
+let presupuesto4 = 400;
+let disponibilidad4 = 50;
+let asesor_disponible = "si";
+let cliente_disponible = "no";
+let propiedad_ocupada = "no";
 
-if (combustible4 >= 50 && energia4 >= 50 && rick_disponible === "si" && summer_disponible === "si" && nave_averiada === "no") {
-    console.log("Viaje autorizado");
+if (presupuesto4 >= 50 && disponibilidad4 >= 50 && asesor_disponible === "si" && cliente_disponible === "si" && propiedad_ocupada === "no") {
+    console.log("Visita autorizada");
 
 } else {
-    if (combustible4 < 50) {
-        console.log("No hay suficiente combustible para el viaje");
+    if (presupuesto4 < 50) {
+        console.log("No hay suficiente presupuesto para la operación");
     }
 }
-if (energia4<50) {
-    console.log("No hay suficiente energía para el viaje");
+if (disponibilidad4 < 50) {
+    console.log("No hay suficiente disponibilidad para la visita");
 }
-if (rick_disponible==="no") {
-    console.log("Rick no está disponible para el viaje");
+if (asesor_disponible === "no") {
+    console.log("El asesor no está disponible para la visita");
 }
-if (summer_disponible==="no") {
-    console.log("Summer no está disponible para el viaje");
+if (cliente_disponible === "no") {
+    console.log("El cliente no está disponible para la visita");
 }
-if (nave_averiada==="si") {
-    console.log("La nave está averiada y no puede realizar el viaje");
+if (propiedad_ocupada === "si") {
+    console.log("La propiedad está ocupada y no puede visitarse");
 }
 
-console.log("Misión de rescate");
+console.log("Campaña de ventas");
 
-let cristalesObjetivos = 200;
-let cristalesRecogidos = 150;
-let combustibleInicial = 1000;
-let combustibleGastado = 800;
-let mortyHerido = "si";
-let naveAveriada = "no";
+let ventasObjetivos = 200;
+let ventasRealizadas = 150;
+let presupuestoInicial = 1000;
+let presupuestoGastado = 800;
+let contratoPendiente = "si";
+let oficinaCerrada = "no";
 let bonificacion = 0;
 
-let porcentajeCumplimiento = (cristalesRecogidos / cristalesObjetivos) * 100;
-let combustibleRestante = combustibleInicial - combustibleGastado;
+let porcentajeCumplimiento = (ventasRealizadas / ventasObjetivos) * 100;
+let presupuestoRestante = presupuestoInicial - presupuestoGastado;
 
-console.log("Resultados de la misión:");
+console.log("Resultados de la campaña:");
 
 if (porcentajeCumplimiento >= 90) {
-    console.log("Misión cumplida con éxito");
+    console.log("Meta cumplida con éxito");
 } else if (porcentajeCumplimiento > 70 && porcentajeCumplimiento < 90) {
-    console.log("Misión cumplida parcialmente");
+    console.log("Meta cumplida parcialmente");
 } else if (porcentajeCumplimiento > 50 && porcentajeCumplimiento <= 70) {
-    console.log("Misión regular, se requiere mejorar");
+    console.log("Meta regular, se requiere mejorar");
 } else {
-    console.log("Misión fallida");
+    console.log("Meta fallida");
 }
 
 console.log("Evaluación de bonificación por desempeño");
 
-if (porcentajeCumplimiento >= 90 && combustibleRestante >= 200) {
+if (porcentajeCumplimiento >= 90 && presupuestoRestante >= 200) {
     bonificacion = 1000;
     console.log("Bonificación otorgada por desempeño excelente.");
 } else {
     console.log("No se otorga bonificación por desempeño.");
 }
 
-console.log("Regreso seguro a la dimensión original");
+console.log("Cierre de jornada en la oficina");
 
-if (mortyHerido === "no" && naveAveriada === "no") {
-    console.log("Regreso seguro a la dimensión original.");
-} else if (mortyHerido === "si" && naveAveriada === "no") {
-    console.log("Regreso a la dimensión original con precaución, Morty está herido.");
-} else if (mortyHerido === "no" && naveAveriada === "si") {
-    console.log("Regreso a la dimensión original con precaución, la nave está averiada.");
+if (contratoPendiente === "no" && oficinaCerrada === "no") {
+    console.log("Cierre normal de jornada en la oficina.");
+} else if (contratoPendiente === "si" && oficinaCerrada === "no") {
+    console.log("Cierre de jornada con precaución, hay un contrato pendiente.");
+} else if (contratoPendiente === "no" && oficinaCerrada === "si") {
+    console.log("Cierre de jornada con precaución, la oficina está cerrada.");
 } else {
-    console.log("Regreso a la dimensión original con precaución, Morty está herido y la nave está averiada.");
+    console.log("Cierre de jornada con precaución, hay un contrato pendiente y la oficina está cerrada.");
 }
 
-console.log("Resumen de la misión");
-console.log("Cristales Objetivos:", cristalesObjetivos);
-console.log("Cristales Recolectados:", cristalesRecogidos);
+console.log("Resumen de la campaña");
+console.log("Ventas Objetivos:", ventasObjetivos);
+console.log("Ventas Realizadas:", ventasRealizadas);
 console.log("Porcentaje de Cumplimiento:", porcentajeCumplimiento.toFixed(2) + "%");
-console.log("Combustible Inicial:", combustibleInicial);
-console.log("Combustible Consumido:", combustibleGastado);
-console.log("Combustible Restante:", combustibleRestante);
-console.log("Morty Herido:", mortyHerido);
-console.log("Nave Averiada:", naveAveriada);
+console.log("Presupuesto Inicial:", presupuestoInicial);
+console.log("Presupuesto Consumido:", presupuestoGastado);
+console.log("Presupuesto Restante:", presupuestoRestante);
+console.log("Contrato Pendiente:", contratoPendiente);
+console.log("Oficina Cerrada:", oficinaCerrada);
 console.log("Bonificación Otorgada:", bonificacion);
 
 

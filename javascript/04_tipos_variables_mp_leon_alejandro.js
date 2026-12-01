@@ -1,27 +1,26 @@
-let nombre = "Morty";
-let edad = 14;
-let esAdulto = false;
-let estatura = 1.40;
-let hablidades = ["Inteligencia", "Ingenio", "Resistencia"];
+let propiedad = "Casa Moderna";
+let habitaciones = 3;
+let estaVendida = false;
+let metrosCuadrados = 140.5;
+let caracteristicas = ["Piscina", "Garaje", "Jardín"];
 
 let direccion = {
-    calle: "Calle Falsa",
+    calle: "Av. Principal",
     numero: 123,
-    ciudad: "Ciudad Imaginaria",
+    ciudad: "Ciudad Central",
 
 };
 
-console.log("Nombre:", nombre);
-console.log("tipo de dato de nombre:", typeof nombre);
-console.log("Edad:", edad);
-console.log("tipo de dato de edad:", typeof edad);
-console.log("Es adulto:", esAdulto);
-console.log("tipo de dato de esAdulto:", typeof esAdulto);
-console.log("Estatura:", estatura);
-console.log("tipo de dato de estatura:", typeof estatura);
-console.log("Habilidades:", hablidades);
-console.log("tipo de dato de hablidades:", typeof hablidades);
+console.log("Propiedad:", propiedad);
+console.log("tipo de dato de propiedad:", typeof propiedad);
+console.log("Habitaciones:", habitaciones);
+console.log("tipo de dato de habitaciones:", typeof habitaciones);
+console.log("Está vendida:", estaVendida);
+console.log("tipo de dato de estaVendida:", typeof estaVendida);
+console.log("Metros cuadrados:", metrosCuadrados);
+console.log("tipo de dato de metrosCuadrados:", typeof metrosCuadrados);
+console.log("Características:", caracteristicas);
+console.log("tipo de dato de caracteristicas:", typeof caracteristicas);
 console.log("Dirección:", direccion);
 console.log("tipo de dato de direccion:", typeof direccion);
-
 

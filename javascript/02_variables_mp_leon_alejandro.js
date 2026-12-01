@@ -1,32 +1,31 @@
 console.log("Hello desde la consola");
 console.log("Declaración de Variables");
 
-let acompanante= "Morty";
-let energia=100;
-let dimension='C-137';
-let tieneCombustible=true;
+let asesor= "Carlos";
+let presupuesto=100;
+let zona='Norte';
+let disponible=true;
 
-console.log(acompanante);
-console.log(energia);
-console.log(dimension);
-console.log(tieneCombustible);
+console.log(asesor);
+console.log(presupuesto);
+console.log(zona);
+console.log(disponible);
 
-acompanante='Rick'
-energia=1500
-dimension='C-140'
-tieneCombustible=false
+asesor='Ana';
+presupuesto=1500;
+zona='Sur';
+disponible=false;
 
 
-console.log(acompanante);
-console.log(energia);
-console.log(dimension);
-console.log(tieneCombustible);
+console.log(asesor);
+console.log(presupuesto);
+console.log(zona);
+console.log(disponible);
 
-var personaje="Jerry";
-console.log("Personaje", personaje);
-personaje='Rick';
-console.log("Nuevo personaje", personaje);
-
+var agente="Luis";
+console.log("Agente", agente);
+agente='Ana';
+console.log("Nuevo agente", agente);
  
 
 
